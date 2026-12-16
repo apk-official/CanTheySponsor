@@ -1,7 +1,7 @@
 {
-  "buildDate": "2026-12-15T06:52:43Z",
-  "buildDateHuman": "15 December 2026",
-  "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b1fb326aa474bcabefc4711/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-14.csv",
+  "buildDate": "2026-12-16T04:27:14Z",
+  "buildDateHuman": "16 December 2026",
+  "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b20ff46b6e89f8fa432d1ea/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-15.csv",
   "sourcePageUrl": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
   "csvChanged": true
 }
